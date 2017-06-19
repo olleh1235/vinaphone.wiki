@@ -1,0 +1,5 @@
+Với mật độ sử dụng dày đặc như hiện tại, Facebook đang dần đóng vai trò một kênh thông tin không thể thiếu của hầu hết người dùng Việt. Ngoài giải trí, giờ đây Facebook đã trở thành nơi trao đổi tin tức, công việc, học tập của đông đảo người dùng mạng; chính vì vậy nhu cầu truy cập facebook trên các thiết bị di động ngày càng cao và đòi hỏi chất lượng cũng như tốc độ cao hơn.
+
+goi-cuoc-3g-facebook-mobifone
+Lướt facebook không giới hạn cùng gói cước 3G Facebook mạng Mobifone.
+Hầu hết người dùng đều không đủ kiên nhẫn nhìn facebook cá nhân của mình load với tốc độ thông thường, trong khi dung lượng tốc độ cao của các gói cước 3G đều có giới hạn. Để giải quyết bài toán đó, Mobifone triển khai cung cấp đến khách hàng các gói cước 3G Mobiofne khác nhau, đáp ứng nhu cầu truy cập facebook không giới hạn.
