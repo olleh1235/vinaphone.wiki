@@ -1,0 +1,1 @@
+Qúy khách hàng chỉ cần thực hiện đăng ký 3g với các gói 3G trong danh sách ưu đãi như “3MIU, 3M70, 12BMIU…” là sẽ được nhận những phần quà hấp dẫn trị giá từ 100,000đ đến 500,000đ.
