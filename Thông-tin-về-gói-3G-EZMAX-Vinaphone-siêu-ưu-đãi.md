@@ -1,0 +1,1 @@
+Hôm nay, dangky3gvina.com sẽ giới thiệu đến quý khách hàng 1 trong các gói 3G cho sim ezCom siêu tiết kiệm nhưng cũng thật nhiều ưu đãi, đó chính là gói EZMAX Vinaphone. Cùng tìm hiểu xem gói EZMAX này đem lại cho thuê bao những lợi ích gì, cước phí ra sao, làm thế nào để tham gia sử dụng nhé quý khách.
