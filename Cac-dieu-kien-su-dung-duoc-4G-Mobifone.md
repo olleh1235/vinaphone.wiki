@@ -2,7 +2,7 @@ Không ít khách hàng vì chưa nắm rõ <a href="http://dichvu3gmobifone.vn/
 
 Điều kiện cần thiết để sử dụng 4G của Mobifone:
 
-Khách hàng muốn <a href=""http://dichvu3gmobifone.vn/dang-ky-4g-mobifone.html>dang ki 4g mobifone</a> ngay trên di động của mình để trải nghiệm tốc độ truy cập cao khoảng 1.5 Gb/s thì phải mua sim 4G MobiFone là điều kiện cần bắt buộc. Tuy nhiên khi khách hàng sử dụng mạng không chỉ đơn thuần là lắp sim 4G vào sử dụng mà còn bắt buộc phải đáp ứng các điều kiện như sau:
+Khách hàng muốn <a href=""http://dichvu3gmobifone.vn/dang-ky-4g-mobifone.html">dang ki 4g mobifone</a> ngay trên di động của mình để trải nghiệm tốc độ truy cập cao khoảng 1.5 Gb/s thì phải mua sim 4G MobiFone là điều kiện cần bắt buộc. Tuy nhiên khi khách hàng sử dụng mạng không chỉ đơn thuần là lắp sim 4G vào sử dụng mà còn bắt buộc phải đáp ứng các điều kiện như sau:
 
 + Khách hàng phải đổi sim 2G/3G sang sim 4G MobiFone hoặc mua sim 4G mới.
 
