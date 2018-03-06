@@ -1,4 +1,4 @@
-Dành cho khách hàng mới gia nhập vào ngôi nhà chung của Vinaphone nhà mạng đã áp dụng ngay chương trình <a href"http://dichvu3gvinaphone.vn/vinaphone-khuyen-mai-thu-3-vui-ve-tang-20-moi-tuan/">khuyến mãi 20% giá trị thẻ nạp ngày 6/3/2018</a> được triển khai vào thứ 3 hàng tuần.
+Dành cho khách hàng mới gia nhập vào ngôi nhà chung của Vinaphone nhà mạng đã áp dụng ngay chương trình <a href="http://dichvu3gvinaphone.vn/vinaphone-khuyen-mai-thu-3-vui-ve-tang-20-moi-tuan/">khuyến mãi 20% giá trị thẻ nạp ngày 6/3/2018</a> được triển khai vào thứ 3 hàng tuần.
 
 Khuyến mãi 20% giá trị thẻ nạp nằm trong chương trình thứ 3 vui vẻ là ưu đãi mà Vinaphone dành riêng cho thuê bao trả trước hòa mạng mới vào ngày thứ 3 mỗi tuần. Sau một thời gian ngắn tham gia thành công chương trình <a href="http://dichvu3gvinaphone.vn/khuyen-mai-vinaphone/">khuyến mãi Vinaphone</a> thuê bao có thể ‘thả ga’ tiêu dùng thì cứ đến ngày thứ 3 hàng tuần bạn sẽ tha hồ bổ sung tài khoản đầy ắp với khuyến mãi 20% thẻ nạp từ Vinaphone để tiếp tục duy trì các hoạt động gọi, nhắn tin và đăng ký 4G Vina để trải nghiệm dịch vụ tiện ích trên di động.
 
